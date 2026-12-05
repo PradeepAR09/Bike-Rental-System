@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Rental System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="brand">
+            <span class="brand-icon">🚲</span>
+            <div>
+                <h2>BikeHub</h2>
+                <p>Bike rental dashboard</p>
+            </div>
+        </div>
+        <nav>
+            <button onclick="show('dashboard')" class="active">📊 Dashboard</button>
+            <button onclick="show('bike')">➕ Add Bike</button>
+            <button onclick="show('customer')">👥 Add Customer</button>
+            <button onclick="show('rent')">🔑 Rent Bike</button>
+            <button onclick="show('manage')">🗂️ Manage Records</button>
+            <button onclick="show('payment')">💳 Payments</button>
+        </nav>
+    </div>
+
+    <div class="main">
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p class="subtitle">Track bikes, customers, rentals and revenue at a glance.</p>
+            </div>
+            <button class="danger-button" onclick="resetDatabase()">Reset Database</button>
+        </header>
+
+        <div id="message" class="message hidden"></div>
+
+        <section id="dashboard" class="section active">
+            <div class="metrics-row">
+                <div class="metric-card">
+                    <span class="metric-icon">🚲</span>
+                    <div>
+                        <p>Total Bikes</p>
+                        <h2 id="totalBikes">0</h2>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">✅</span>
+                    <div>
+                        <p>Available</p>
+                        <h2 id="availableBikes">0</h2>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">🔴</span>
+                    <div>
+                        <p>Rented</p>
+                        <h2 id="rentedBikes">0</h2>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">👥</span>
+                    <div>
+                        <p>Customers</p>
+                        <h2 id="totalCustomers">0</h2>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon"></span>
+                    <div>
+                        <p>Revenue</p>
+                        <h2 id="revenue">₹0</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-cards">
+                <div class="dashboard-card">
+                    <div class="dashboard-card-header">
+                        <h3>Available Bikes</h3>
+                        <button class="small-button" onclick="loadAvailableBikes()">Load Bikes</button>
+                    </div>
+                    <div id="availableList" class="dashboard-list">No bikes loaded</div>
+                </div>
+                <div class="dashboard-card">
+                    <div class="dashboard-card-header">
+                        <h3>Rented Bikes</h3>
+                        <button class="small-button" onclick="loadRentedBikes()">Load Bikes</button>
+                    </div>
+                    <div id="rentedList" class="dashboard-list">No rentals loaded</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bike" class="section">
+            <div class="card form-card">
+                <h2>Add Bike</h2>
+                <input id="bikeName" type="text" placeholder="Enter bike name">
+                <button onclick="addBike()">Add Bike</button>
+                <div id="bikeResult" class="result"></div>
+            </div>
+        </section>
+
+        <section id="customer" class="section">
+            <div class="card form-card">
+                <h2>Add Customer</h2>
+                <input id="name" type="text" placeholder="Customer name">
+                <input id="phone" type="text" placeholder="Phone number">
+                <button onclick="addCustomer()">Add Customer</button>
+                <div id="customerResult" class="result"></div>
+            </div>
+        </section>
+
+        <section id="rent" class="section">
+            <div class="grid">
+                <div class="card form-card">
+                    <h2>Rent Bike</h2>
+                    <label for="bikeId">Available Bike</label>
+                    <select id="bikeId"></select>
+                    <label for="custId">Customer</label>
+                    <select id="custId"></select>
+                    <label for="rentDate">Rent Date</label>
+                    <input id="rentDate" type="date">
+                    <button onclick="rentBike()">Rent Bike</button>
+                    <div id="rentalResult" class="result"></div>
+                </div>
+                <div class="card form-card">
+                    <h2>Return Bike</h2>
+                    <input id="rentalId" type="number" placeholder="Rental ID">
+                    <label for="returnDate">Return Date</label>
+                    <input id="returnDate" type="date">
+                    <button onclick="returnBike()">Return Bike</button>
+                    <div id="returnResult" class="result"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="manage" class="section">
+            <div class="grid">
+                <div class="card table-card wide">
+                    <div class="section-header">
+                        <h2>Rental Details</h2>
+                        <button onclick="loadManageData()">Refresh All</button>
+                    </div>
+                    <table id="rentalsTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Bike</th>
+                                <th>Customer</th>
+                                <th>Rent Date</th>
+                                <th>Return Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+                <div class="card table-card">
+                    <div class="section-header">
+                        <h2>Customer Details</h2>
+                        <button onclick="loadCustomers()">Refresh Customers</button>
+                    </div>
+                    <table id="customersTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Phone</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+                <div class="card table-card">
+                    <div class="section-header">
+                        <h2>Bike Details</h2>
+                        <button onclick="loadBikes()">Refresh Bikes</button>
+                    </div>
+                    <table id="bikesTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="payment" class="section">
+            <div class="card form-card">
+                <h2>Payments</h2>
+                <input id="payRentalId" type="number" placeholder="Rental ID">
+                <button onclick="makePayment()">Process Payment</button>
+                <div id="paymentResult" class="result"></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

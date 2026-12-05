@@ -1,0 +1,402 @@
+[
+  {
+    "timestamp": "2026-05-19T18:52:42.428Z",
+    "route": "POST /add-bike",
+    "source": "body",
+    "data": {
+      "bike_name": "pulsar"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T18:53:16.917Z",
+    "route": "POST /add-customer",
+    "source": "body",
+    "data": {
+      "name": "Sheshadri L",
+      "phone": "33435353"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T18:53:27.435Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "1",
+      "customer_id": "1",
+      "rent_date": "2026-05-19"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:12:57.772Z",
+    "route": "POST /add-bike",
+    "source": "body",
+    "data": {
+      "bike_name": "pulsar"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:13:09.581Z",
+    "route": "POST /add-bike",
+    "source": "body",
+    "data": {
+      "bike_name": "r15"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:13:21.733Z",
+    "route": "POST /add-customer",
+    "source": "body",
+    "data": {
+      "name": "Sheshadri L",
+      "phone": "8217674279"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:13:32.547Z",
+    "route": "POST /add-customer",
+    "source": "body",
+    "data": {
+      "name": "pradeep",
+      "phone": "127582358723"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:13:42.429Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "1",
+      "customer_id": "1",
+      "rent_date": "2026-05-13"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:14:49.123Z",
+    "route": "POST /return-bike",
+    "source": "body",
+    "data": {
+      "rental_id": "2",
+      "return_date": "2026-06-20"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:16:00.552Z",
+    "route": "POST /return-bike",
+    "source": "body",
+    "data": {
+      "rental_id": "2",
+      "return_date": "2026-05-20"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:16:11.812Z",
+    "route": "POST /return-bike",
+    "source": "body",
+    "data": {
+      "rental_id": "1",
+      "return_date": "2026-05-20"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:16:25.852Z",
+    "route": "POST /make-payment",
+    "source": "body",
+    "data": {
+      "rental_id": "2"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:16:30.034Z",
+    "route": "POST /make-payment",
+    "source": "body",
+    "data": {
+      "rental_id": "1"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:16:56.604Z",
+    "route": "POST /make-payment",
+    "source": "body",
+    "data": {
+      "rental_id": "1"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:17:13.291Z",
+    "route": "POST /return-bike",
+    "source": "body",
+    "data": {
+      "rental_id": "1",
+      "return_date": "2026-05-20"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:17:14.202Z",
+    "route": "POST /return-bike",
+    "source": "body",
+    "data": {
+      "rental_id": "1",
+      "return_date": "2026-05-20"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:17:14.475Z",
+    "route": "POST /return-bike",
+    "source": "body",
+    "data": {
+      "rental_id": "1",
+      "return_date": "2026-05-20"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:17:14.754Z",
+    "route": "POST /return-bike",
+    "source": "body",
+    "data": {
+      "rental_id": "1",
+      "return_date": "2026-05-20"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:17:25.540Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "1",
+      "customer_id": "1",
+      "rent_date": "2026-05-16"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:44:05.544Z",
+    "route": "POST /add-bike",
+    "source": "body",
+    "data": {
+      "bike_name": "Hero Honda"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:45:13.654Z",
+    "route": "POST /add-bike",
+    "source": "body",
+    "data": {
+      "bike_name": "Honda shine"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:45:36.035Z",
+    "route": "POST /add-bike",
+    "source": "body",
+    "data": {
+      "bike_name": "Hero splender plus"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:45:48.437Z",
+    "route": "POST /add-bike",
+    "source": "body",
+    "data": {
+      "bike_name": "Yamaha FZ"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:46:34.346Z",
+    "route": "POST /add-bike",
+    "source": "body",
+    "data": {
+      "bike_name": "KTM Duke 200"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:46:48.707Z",
+    "route": "POST /add-bike",
+    "source": "body",
+    "data": {
+      "bike_name": "Yamaha R15"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:47:12.693Z",
+    "route": "POST /add-customer",
+    "source": "body",
+    "data": {
+      "name": "Pradeep",
+      "phone": "1654328971"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:47:37.731Z",
+    "route": "POST /add-customer",
+    "source": "body",
+    "data": {
+      "name": "Pavan",
+      "phone": "9182736454"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:47:56.747Z",
+    "route": "POST /add-customer",
+    "source": "body",
+    "data": {
+      "name": "SLN Swamy",
+      "phone": "9128374656"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:48:26.603Z",
+    "route": "POST /add-customer",
+    "source": "body",
+    "data": {
+      "name": "Manju V N",
+      "phone": "8123459637"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T19:48:58.740Z",
+    "route": "POST /add-customer",
+    "source": "body",
+    "data": {
+      "name": "Pareekshit",
+      "phone": "8213546785"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T20:35:06.343Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "5",
+      "customer_id": "2",
+      "rent_date": "2026-05-19"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T20:35:22.132Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "5",
+      "customer_id": "2",
+      "rent_date": "2026-05-20"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T20:36:14.827Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "3",
+      "customer_id": "5",
+      "rent_date": "2026-05-21"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T20:36:35.012Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "1",
+      "customer_id": "1",
+      "rent_date": "2026-05-20"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T20:37:27.778Z",
+    "route": "POST /return-bike",
+    "source": "body",
+    "data": {
+      "rental_id": "2",
+      "return_date": "2026-05-22"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T20:41:39.107Z",
+    "route": "POST /make-payment",
+    "source": "body",
+    "data": {
+      "rental_id": "2"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T04:59:21.337Z",
+    "route": "POST /add-customer",
+    "source": "body",
+    "data": {
+      "name": "abcd",
+      "phone": "1234"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T04:59:37.434Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "2",
+      "customer_id": "6",
+      "rent_date": "2026-05-22"
+    }
+  },
+  {
+    "timestamp": "2026-07-06T16:31:37.546Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "3",
+      "customer_id": "1",
+      "rent_date": "2026-05-10"
+    }
+  },
+  {
+    "timestamp": "2026-07-06T16:31:47.733Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "3",
+      "customer_id": "1",
+      "rent_date": "2026-07-10"
+    }
+  },
+  {
+    "timestamp": "2026-07-06T16:32:45.079Z",
+    "route": "POST /make-payment",
+    "source": "body",
+    "data": {
+      "rental_id": "2"
+    }
+  },
+  {
+    "timestamp": "2026-07-06T16:32:52.317Z",
+    "route": "POST /make-payment",
+    "source": "body",
+    "data": {
+      "rental_id": "1"
+    }
+  },
+  {
+    "timestamp": "2026-07-06T16:33:28.039Z",
+    "route": "POST /return-bike",
+    "source": "body",
+    "data": {
+      "rental_id": "4",
+      "return_date": "2026-06-06"
+    }
+  },
+  {
+    "timestamp": "2026-07-06T16:33:41.111Z",
+    "route": "POST /make-payment",
+    "source": "body",
+    "data": {
+      "rental_id": "4"
+    }
+  },
+  {
+    "timestamp": "2026-07-23T11:04:51.282Z",
+    "route": "POST /rent-bike",
+    "source": "body",
+    "data": {
+      "bike_id": "4",
+      "customer_id": "1",
+      "rent_date": "2026-08-01"
+    }
+  }
+]
