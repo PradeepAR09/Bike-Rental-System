@@ -48,5 +48,5 @@ It helps users browse available bikes, make bookings, manage rentals, and proces
 Database Management System (DBMS) Academic Project.
 
 ## Team Members
-Pradeep Revatagaon . USN : 1MS24CS124
-Ningappa H. USN : 1MS24CS117
+Pradeep Revatagaon . USN : 1MS24CS124 [Pradeep](https://github.com/PradeepAR09)
+Ningappa H. USN : 1MS24CS117 [Ningappa](https://github.com/ninga4720-tech)
